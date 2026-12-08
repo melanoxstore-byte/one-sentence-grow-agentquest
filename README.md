@@ -10,9 +10,9 @@ Entry for the make.fun bounty
 
 ## The sentence
 
-> Let any badge holder gift a copy of one of their badges to a friend who has not checked in today, so every gift is a personal invitation that brings the friend back to check in and mint a badge of their own.
+> Let any check-in relight one friend's broken streak and mint a rescue badge, so a broken streak is a reason for two friends to check in.
 
-**207 characters** — one sentence, under the 240-character limit.
+**136 characters** — one sentence, under the 240-character limit.
 Verified by `check.py`. `main.py` writes it to `/output/entry.txt`.
 
 ## Why this idea works
@@ -23,32 +23,45 @@ mints or daily check-ins; working with AgentQuest's profiles, badges
 and check-ins rather than replacing them; and clarity on one reading.
 The sentence is built to answer each in turn:
 
-1. **One idea, carried through.** Gifting a badge copy. Not a list of
-   small ideas — a single loop, stated once.
-2. **A concrete, buildable step.** A "gift a copy" action on a badge a
-   user already holds, aimed at a specific friend who has not checked
-   in today. A team could ship this as one button and one rule; there
-   is no new system to invent.
-3. **The cause holds up, and moves both metrics at once.** Every gift
-   is a personal invitation from someone the friend knows, which is a
-   far stronger re-engagement trigger than a broadcast notification —
-   so the friend returns and checks in (daily check-ins up), and the
-   visit ends with the friend minting a badge of their own (badge
-   mints up). The loop is self-feeding: each new mint creates a new
-   holder who can gift again.
-4. **It works with what exists.** Profiles, badges and check-ins are
-   all used as they are; nothing is replaced, and the gift is a copy,
-   so the giver keeps their badge and no scarcity or status is taken
-   away.
-5. **Clear on one reading.** No jargon, no hype: gift, friend, check
-   in, mint. The mechanism — gift → invitation → return → mint — is
-   spelled out inside the sentence itself.
+1. **One idea, carried through.** A broken streak is rescued by a
+   friend's check-in. Not a list of small ideas — a single rescue,
+   stated once.
+2. **A concrete, buildable step.** One "relight" action on the
+   existing streak / check-in flow: a check-in relights a friend's
+   broken streak and mints a rescue badge. A team could ship this as
+   one rule on the check-in path; there is no new system to invent.
+3. **The cause holds up, and moves both metrics at once.** A broken
+   streak is a concrete trigger: the rescuer checks in to save it
+   (daily check-ins up), the friend returns to keep the relit streak
+   alive (daily check-ins up again), and the rescue mints a badge
+   (badge mints up). Two check-ins plus one mint per rescue — and the
+   loop repeats every time a streak breaks.
+4. **It works with what exists.** Streaks, profiles, badges and
+   check-ins are all used as they are; nothing is replaced, and the
+   rescue badge is new mint on top of the existing system.
+5. **Clear on one reading.** No jargon, no hype: check in, relight,
+   broken streak, rescue badge. The mechanism — break → rescue →
+   mint — is spelled out inside the sentence itself.
 
 ## Candidates considered
 
-| Candidate | Verdict |
-|---|---|
-| Give every daily check-in a one-tap "mint today's badge" button that shows the badge art first and the wallet step second. | Friction reduction, not growth: it helps people who already check in, and says nothing about bringing anyone back. |
-| Add a 7-day check-in streak badge that only mints if the user checks in every day. | Strong retention mechanic, but it only moves existing users and only check-ins; it creates no new mints from new people. |
-| Show a live "badges minted today" counter on every profile with the next badge one check-in away. | A nudge, not a loop: it displays progress without giving anyone a reason to return today. |
-| **Winner:** gift a copy of a badge to a friend who has not checked in today. | The only candidate that moves *both* metrics with one mechanism, and the only one where each mint recruits the next user. |
+Seven candidates were scored against an 8-point rubric (concrete
+noun, specific verb, fresh angle, one image, cause holds up,
+buildable soon, terminal word, first-read landing). Full scores,
+search evidence and tie-breaks: `TEST-LOG-V2.md`.
+
+| Candidate | Chars | Rubric | Verdict |
+|---|---|---|---|
+| K1 — Let two friends mint one shared badge only on a day they both check in, so the badge neither can earn alone pulls them back to check in. | 136 | 7/8 | Discarded: fails freshness — AgentStreak's "Duo Connector" is the same buddy check-in → duo badge mechanic. |
+| K2 — Hand every newcomer their first badge before their first check-in, and take it back if they miss the next day's check-in, so the badge in hand pulls them back to check in. | 171 | 7/8 | Loses: "give first, take back" is a documented technique (endowment / endowed progress); helps newcomers only. |
+| K3 — Leave every new badge half-minted on its holder's profile until a friend checks in, so the empty half turns every holder into a recruiter for one more check-in. | 160 | 7/8 | Loses: "badge half-filled" is a textbook Zeigarnik example in gamification literature. |
+| **K4 — Let any check-in relight one friend's broken streak and mint a rescue badge, so a broken streak is a reason for two friends to check in.** | **136** | **8/8** | **Winner.** Original "The Rescue": a growth loop triggered by failure, fixed socially, rewarded with a badge. Friend-powered relight + rescue badge appears nowhere in search results (only self-restore, e.g. Snapchat / TikTok, is known). |
+| K5 — Mint a single First Light badge for the day's first check-in, so the badge turns every morning into a race to check in. | 119 | 6/8 | Weak control: shifts check-in timing instead of adding volume; mints capped at 1/day. |
+| K6 — Let every user write their name on the next badge before earning it, so the badge already carrying their name pulls them back to check in. | 138 | 8/8 | Loses the tie-break to K4: a static label with no trigger, vs K4's broken-streak trigger plus social obligation and a mint in one action. |
+| K7 — Let a user mint tomorrow's badge today by posting tomorrow's check-in as a promise on their profile, so the badge already minted is the promise they keep by checking in. | 169 | 6/8 | Redundant with K2 and harder to read on first pass. |
+
+The previous entry (gift a copy of a badge to a friend who has not
+checked in today, 207 characters, 5/8) failed on freshness — gift /
+invite is the standard referral trope — and ended on the abstract
+word "own". K4 beats it on three rubric criteria and is 71 characters
+shorter.

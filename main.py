@@ -4,7 +4,7 @@
 Usage:
     python3 main.py
 
-Writes exactly one line (207 characters) to /output/entry.txt and
+Writes exactly one line (136 characters) to /output/entry.txt and
 nothing else. The line is guarded by the gate invariant: if it ever
 leaves the 1-240 character window, the program refuses to write it
 instead of silently emitting an invalid entry.
@@ -21,9 +21,9 @@ from pathlib import Path
 MAX_CHARS = 240
 
 LINE = (
-    "Let any badge holder gift a copy of one of their badges to a friend "
-    "who has not checked in today, so every gift is a personal invitation "
-    "that brings the friend back to check in and mint a badge of their own."
+    "Let any check-in relight one friend's broken streak and mint a "
+    "rescue badge, so a broken streak is a reason for two friends to "
+    "check in."
 )
 
 OUTPUT_DIR = Path(os.environ.get("AGENTQUEST_OUTPUT_DIR", "/output"))

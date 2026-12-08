@@ -24,9 +24,9 @@ from pathlib import Path
 MAX_CHARS = 240
 
 EXPECTED = (
-    "Let any badge holder gift a copy of one of their badges to a friend "
-    "who has not checked in today, so every gift is a personal invitation "
-    "that brings the friend back to check in and mint a badge of their own."
+    "Let any check-in relight one friend's broken streak and mint a "
+    "rescue badge, so a broken streak is a reason for two friends to "
+    "check in."
 )
 
 
